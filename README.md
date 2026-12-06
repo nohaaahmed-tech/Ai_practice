@@ -2,13 +2,6 @@
 
 A collection of hands-on notebooks where I practice data cleaning and machine learning with Python and TensorFlow. All notebooks were created and run in Google Colab.
 
-## Notebooks
-
-| Notebook | Description | Open in Colab |
-| --- | --- | --- |
-| [clean_dataset.ipynb](clean_dataset.ipynb) | Loading a dataset and cleaning it: handling missing values, removing duplicates, fixing data types | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nohaaahmed-tech/Ai_practice/blob/main/clean_dataset.ipynb) |
-| [Tensorflow_smaple_project.ipynb](Tensorflow_smaple_project.ipynb) | A sample project that builds, trains, and evaluates a neural network with TensorFlow | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nohaaahmed-tech/Ai_practice/blob/main/Tensorflow_smaple_project.ipynb) |
-
 ## Tech Stack
 
 - Python 3
