@@ -29,6 +29,4 @@ Click the "Open In Colab" badge next to a notebook, then choose **Runtime → Ru
 - Building a simple model with TensorFlow
 - Evaluating results and improving them
 
-## Author
 
-**nohaaahmed-tech**: [GitHub profile](https://github.com/nohaaahmed-tech)
